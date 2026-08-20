@@ -125,7 +125,9 @@ Deployment configuration: `.github/workflows/deploy.yml`
 
 ## License
 
-MIT License
+Copyright (c) 2026 cch961. All rights reserved.
+
+The source code in this repository is provided for viewing purposes only. It may not be copied, modified, distributed, or used to create derivative works without the explicit permission of the copyright holder.
 
 ---
 
